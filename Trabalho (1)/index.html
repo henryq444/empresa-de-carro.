@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="img/icon.png">
+    <title>CarSantos - Venda de Carros</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <img src="img/icon.png" alt="SantosCar">
+                <span>CarSantos</span>
+            </div>
+            <div class="header-info">
+                <span class="location">LOCALIZAÇÃO</span>
+            </div>
+        </header>
+
+        <section class="filters">
+            <h2>FILTROS</h2>
+            <div class="filter-options">
+                <div class="filter-group">
+                    <label>LOCALIZAÇÃO</label>
+                    <select>
+                        <option>PR - Piraquara</option>
+                        <option>PR - Pinhais</option>
+                        <option>PR - São José Dos Pinhais</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>PREÇOS</label>
+                    <select>
+                        <option>Até R$ 20.000</option>
+                        <option>R$ 20.000 - R$ 40.000</option>
+                        <option>Acima de R$ 40.000</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>KM's</label>
+                    <select>
+                        <option>Até 50.000 km</option>
+                        <option>50.000 - 100.000 km</option>
+                        <option>Acima de 100.000 km</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <section class="cars-grid">
+            <!-- VECTRA -->
+            <div class="car-card">
+                <div class="car-header">
+                    <h3 class="car-model">VECTRA</h3>
+                    <div class="car-specs">
+                        <span>2.0 Turbo </span>
+                        <span>Manual</span>
+                    </div>
+                </div>
+                <div class="car-image">
+                    <img src="./img/1-vectra.png" alt="Chevrolet Celta">
+                </div>
+                <div class="car-details">
+                    <div class="car-info">
+                        <span class="hours">1998/1999</span>
+                        <span class="km">167.982 Km</span>
+                    </div>
+                    <div class="car-price">R$ 19.999</div>
+                </div>
+                <div class="car-buttons">
+                    <button class="info-btn" onclick="openCarDetail('./1-vectra-detalhes.html')">
+                        📋 Ver Informações
+                    </button>
+                    <button class="contact-btn" onclick="openContactModal('CELTA', 'R$ 30.000')">
+                        💬 Entrar em Contato
+                    </button>
+                </div>
+            </div>
+
+            <!-- BYD SEAL -->
+            <div class="car-card">
+                <div class="car-header">
+                    <h3 class="car-model">BYD Seal</h3>
+                    <div class="car-specs">
+                        <span>Elétrico 531cv</span>
+                        <span>Automático</span>
+                    </div>
+                </div>
+                <div class="car-image">
+                    <img src="./img/2-seal.jpg" alt="Fiat Uno">
+                </div>
+                <div class="car-details">
+                    <div class="car-info">
+                        <span class="hours">2023/2024</span>
+                        <span class="km">10.654 Km</span>
+                    </div>
+                    <div class="car-price">R$ 215.059</div>
+                </div>
+                <div class="car-buttons">
+                    <button class="info-btn" onclick="openCarDetail('./2-byd-seal.html')">
+                        📋 Ver Informações
+                    </button>
+                    <button class="contact-btn" onclick="openContactModal('2-byd-seal.html')">
+                        💬 Entrar em Contato
+                    </button>
+                </div>
+            </div>
+
+            <!-- SAVEIRO -->
+            <div class="car-card">
+                <div class="car-header">
+                    <h3 class="car-model">SAVEIRO</h3>
+                    <div class="car-specs">
+                        <span>1.6 Flex</span>
+                        <span>Manual</span>
+                    </div>
+                </div>
+                <div class="car-image">
+                    <img src="./img/3-saveiro.jpg" alt="Saveiro">
+                </div>
+                <div class="car-details">
+                    <div class="car-info">
+                        <span class="hours">2021/2022</span>
+                        <span class="km">35.179 Km</span>
+                    </div>
+                    <div class="car-price">R$ 60.000</div>
+                </div>
+                <div class="car-buttons">
+                    <button class="info-btn" onclick="openCarDetail('./3-saveiro-detalhes.html')">
+                        📋 Ver Informações
+                    </button>
+                    <button class="contact-btn" onclick="openContactModal('Saveiro', 'R$ 60.000')">
+                        💬 Entrar em Contato
+                    </button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <div class="car-header">
+                    <h3 class="car-model">CELTA</h3>
+                    <div class="car-specs">
+                        <span>1.0 Flex</span>
+                        <span>Manual</span>
+                    </div>
+                </div>
+                <div class="car-image">
+                    <img src="./img/4-celta.jpg" alt="Chevrolet Celta">
+                </div>
+                <div class="car-details">
+                    <div class="car-info">
+                        <span class="hours">2007/2008</span>
+                        <span class="km">112.593 Km</span>
+                    </div>
+                    <div class="car-price">R$ 30.000</div>
+                </div>
+                <div class="car-buttons">
+                    <button class="info-btn" onclick="openCarDetail('./4-celta-detalhes.html')">
+                        📋 Ver Informações
+                    </button>
+                    <button class="contact-btn" onclick="openContactModal('CELTA', 'R$ 30.000')">
+                        💬 Entrar em Contato
+                    </button>
+                </div>
+            </div>
+
+            <!-- Uno -->
+            <div class="car-card">
+                <div class="car-header">
+                    <h3 class="car-model">UNO</h3>
+                    <div class="car-specs">
+                        <span>1.0 Fire</span>
+                        <span>Manual</span>
+                    </div>
+                </div>
+                <div class="car-image">
+                    <img src="./img/5-uno.jpg" alt="Fiat Uno">
+                </div>
+                <div class="car-details">
+                    <div class="car-info">
+                        <span class="hours">2004/2005</span>
+                        <span class="km">123.552 Km</span>
+                    </div>
+                    <div class="car-price">R$ 17.500</div>
+                </div>
+                <div class="car-buttons">
+                    <button class="info-btn" onclick="openCarDetail('./5-uno-detalhes.html')">
+                        📋 Ver Informações
+                    </button>
+                    <button class="contact-btn" onclick="openContactModal('UNO', 'R$ 17.500')">
+                        💬 Entrar em Contato
+                    </button>
+                </div>
+            </div>
+
+            <!-- OMÊGA -->
+            <div class="car-card">
+                <div class="car-header">
+                    <h3 class="car-model">OMÊGA</h3>
+                    <div class="car-specs">
+                        <span>2.0 TURBO </span>
+                        <span>Manual</span>
+                    </div>
+                </div>
+                <div class="car-image">
+                    <img src="./img/6-omega.jpg" alt="OMEGA">
+                </div>
+                <div class="car-details">
+                    <div class="car-info">
+                        <span class="hours">1996/1997</span>
+                        <span class="km">174.164 Km</span>
+                    </div>
+                    <div class="car-price">R$ 34.999</div>
+                </div>
+                <div class="car-buttons">
+                    <button class="info-btn" onclick="openCarDetail('6-omega.detalhes.html')">
+                        📋 Ver Informações
+                    </button>
+                    <button class="contact-btn" onclick="openContactModal('Saveiro', 'R$ 60.000')">
+                        💬 Entrar em Contato
+                    </button>
+                </div>
+            </div>
+
+            <!-- FUSCA -->
+            <div class="car-card">
+                <div class="car-header">
+                    <h3 class="car-model">FUSCA</h3>
+                    <div class="car-specs">
+                        <span>1.6 Flex</span>
+                        <span>Manual</span>
+                    </div>
+                </div>
+                <div class="car-image">
+                    <img src="./img/7-FUSCA-DETALHES.JPG" alt="FUSCA">
+                </div>
+                <div class="car-details">
+                    <div class="car-info">
+                        <span class="hours">1962</span>
+                        <span class="km">197.854 Km</span>
+                    </div>
+                    <div class="car-price">R$ 59.999</div>
+                </div>
+                <div class="car-buttons">
+                    <button class="info-btn" onclick="openCarDetail('7-fusca-detalhes.html')">
+                        📋 Ver Informações
+                    </button>
+                    <button class="contact-btn" onclick="openContactModal('FUSCA', 'R$ 59.999')">
+                        💬 Entrar em Contato
+                    </button>
+                </div>
+            </div>
+
+            <!-- SIENA -->
+            <div class="car-card">
+                <div class="car-header">
+                    <h3 class="car-model"> GRAND SIENA</h3>
+                    <div class="car-specs">
+                        <span>1.6 </span>
+                        <span>Manual</span>
+                    </div>
+                </div>
+                <div class="car-image">
+                    <img src="./img/8-grand-siena-detalhes.webp" alt="GRAND SIENA">
+                </div>
+                <div class="car-details">
+                    <div class="car-info">
+                        <span class="hours">2014</span>
+                        <span class="km">89.765</span>
+                    </div>
+                    <div class="car-price">R$ 46.579</div>
+                </div>
+                <div class="car-buttons">
+                    <button class="info-btn" onclick="openCarDetail('8-grand-siena-detalhes.html')">
+                        📋 Ver Informações
+                    </button>
+                    <button class="contact-btn" onclick="openContactModal('GRAND SIENA')">
+                        💬 Entrar em Contato
+                    </button>
+                </div>
+            </div>
+
+            <!-- FOX -->
+            <div class="car-card">
+                <div class="car-header">
+                    <h3 class="car-model">FOX</h3>
+                    <div class="car-specs">
+                        <span>1.6 </span>
+                        <span>Manual</span>
+                    </div>
+                </div>
+                <div class="car-image">
+                    <img src="./img/9-FOX-DETALHES.jpg" alt="FOX">
+                </div>
+                <div class="car-details">
+                    <div class="car-info">
+                        <span class="hours">2011</span>
+                        <span class="km">167.498 KM</span>
+                    </div>
+                    <div class="car-price">R$ 32.900</div>
+                </div>
+                <div class="car-buttons">
+                    <button class="info-btn" onclick="openCarDetail('9-FOX-DETALHES.html')">
+                        📋 Ver Informações
+                    </button>
+                    <button class="contact-btn" onclick="openContactModal('FOX', 'R$ 32.900')">
+                        💬 Entrar em Contato
+                    </button>
+                </div>
+            </div>
+
+            <!-- JETTA -->
+            <div class="car-card">
+                <div class="car-header">
+                    <h3 class="car-model">JETTA TSI</h3>
+                    <div class="car-specs">
+                        <span>2.0 TSI TURBO</span>
+                        <span>AUTOMÁTICO</span>
+                    </div>
+                </div>
+                <div class="car-image">
+                    <img src="./img/10-jetta-detalhes.jpg" alt="JETTA TSI">
+                </div>
+                <div class="car-details">
+                    <div class="car-info">
+                        <span class="hours">2020</span>
+                        <span class="km">81.898 Km</span>
+                    </div>
+                    <div class="car-price">R$ 163.900 </div>
+                </div>
+                <div class="car-buttons">
+                    <button class="info-btn" onclick="openCarDetail('10-jetta-detalhes.html')">
+                        📋 Ver Informações
+                    </button>
+                    <button class="contact-btn" onclick="openContactModal('JETTA TSI')">
+                        💬 Entrar em Contato
+                    </button>
+                </div>
+            </div>
+
+            <!-- CHEVETTE -->
+            <div class="car-card">
+                <div class="car-header">
+                    <h3 class="car-model">CHEVETTE</h3>
+                    <div class="car-specs">
+                        <span>1.6 </span>
+                        <span>Manual</span>
+                    </div>
+                </div>
+                <div class="car-image">
+                    <img src="./img/11-CHEVETTE-DETALHES.jpg" alt="CHEVETTE">
+                </div>
+                <div class="car-details">
+                    <div class="car-info">
+                        <span class="hours">1998</span>
+                        <span class="km">194.854</span>
+                    </div>
+                    <div class="car-price">R$ 20.357</div>
+                </div>
+                <div class="car-buttons">
+                    <button class="info-btn" onclick="openCarDetail('11-CHEVETTE-DETALHES.html')">
+                        📋 Ver Informações
+                    </button>
+                    <button class="contact-btn" onclick="openContactModal('CHEVETTE')">
+                        💬 Entrar em Contato
+                    </button>
+                </div>
+            </div>
+
+
+            <!-- AMAROK -->
+            <div class="car-card">
+                <div class="car-header">
+                    <h3 class="car-model">AMAROK</h3>
+                    <div class="car-specs">
+                        <span>3.0 V6</span>
+                        <span>AUTOMÁTICA</span>
+                    </div>
+                </div>
+                <div class="car-image">
+                    <img src="./img/12-amarok-detalhes.webp" alt="AMAROK">
+                </div>
+                <div class="car-details">
+                    <div class="car-info">
+                        <span class="hours">2018</span>
+                        <span class="km">56.846 Km</span>
+                    </div>
+                    <div class="car-price">R$ 148.990</div>
+                </div>
+                <div class="car-buttons">
+                    <button class="info-btn" onclick="openCarDetail('12-amarok-detalhes.html')">
+                        📋 Ver Informações
+                    </button>
+                    <button class="contact-btn" onclick="openContactModal('AMAROK')">
+                        💬 Entrar em Contato
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="company-info">
+                <h3>UMA EMPRESA - CAR GROUP</h3>
+                <p>BAIXE NOSSO APP</p>
+            </div>
+            <div class="contact-info">
+                <p>📍 Gerdal Ribeiro, 155</p>
+                <p>📄 01.234.50/0001-09</p>
+                <p>📞 (41) 9 8863-6216</p>
+                <p>✉️ santos290609@gmail.com</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Modal de Contato -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Entre em Contato</h2>
+            <form id="contactForm" onsubmit="submitForm(event)">
+                <div class="form-group">
+                    <label for="name">Seu nome:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Seu telefone:</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="car">Carro de Interesse:</label>
+                    <input type="text" id="car" name="car" readonly>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensagem:</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">ENVIAR MENSAGEM</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
